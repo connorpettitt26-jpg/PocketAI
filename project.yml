@@ -1,0 +1,32 @@
+name: PocketAI
+options:
+  bundleIdPrefix: com.pocketai
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PocketAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - PocketAIApp.swift
+      - ContentView.swift
+      - ChatViewModel.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pocketai.app
+        INFOPLIST_FILE: Info.plist
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGNING_ALLOWED: NO
+schemes:
+  PocketAI:
+    build:
+      targets:
+        PocketAI: all
+    run:
+      config: Debug
+    archive:
+      config: Release
